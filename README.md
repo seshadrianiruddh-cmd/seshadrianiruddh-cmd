@@ -21,13 +21,15 @@
 ---
 
 ### 📌 मेरे प्रमुख प्रोजेक्ट्स:
-- 🔹 gps-camera-android - Professional GPS Camera with customizable location stamps, maps, projects, and photo reports.
-- 🔹 developer-toggle-app - A fast, offline-first Android utility app built with Jetpack Compose to toggle Developer Options, USB Debugging, and Development Mode instantly.
+- 🔹 [sampoorna-panchatantra-android](https://github.com/seshadrianiruddh-cmd/sampoorna-panchatantra-android) - Offline Hindi E-Book Android app for Sampoorna Panchatantra (67 stories across 5 Tantras) built with Kotlin, Jetpack Compose, Room & Material 3.
+- 🔹 [win11-mobile-hotspot](https://github.com/seshadrianiruddh-cmd/win11-mobile-hotspot) - Modern dark-themed Windows 11 Mobile Hotspot Manager with real-time connected devices dashboard.
+- 🔹 [gps-camera-android](https://github.com/seshadrianiruddh-cmd/gps-camera-android) - Professional GPS Camera with customizable location stamps, maps, projects, and photo reports.
+- 🔹 [developer-toggle-app](https://github.com/seshadrianiruddh-cmd/developer-toggle-app) - A fast, offline-first Android utility app built with Jetpack Compose to toggle Developer Options, USB Debugging, and Development Mode instantly.
 
 ---
 
 ### 📬 मुझसे संपर्क करें:
 
-[![Portfolio ] - https://portfolio-eight-lime-32.vercel.app/
+- 🌐 **Portfolio (Prem AI Hub):** [https://premaihub.vercel.app](https://premaihub.vercel.app)
 
 
